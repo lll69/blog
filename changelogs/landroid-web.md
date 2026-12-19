@@ -6,6 +6,8 @@ date: 2026-12-19 21:45 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
+top_title: Changelogs
+top_link: /changelogs/
 ---
 
 以下列出 LAndroid-Web 项目的主要更新日志
