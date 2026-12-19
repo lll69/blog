@@ -1,0 +1,129 @@
+---
+layout: post
+title: "LAndroid-Web 更新日志"
+top_title: Changelog
+date: 2026-12-19 17:02 +0800
+categories: [changelog]
+lang: zh-CN
+permalink: /changelogs/landroid-web.html
+---
+
+以下列出 LAndroid-Web 项目的主要更新日志
+
+## 2026-12-19
+
+* 更多彩蛋为旧版浏览器添加支持，已在 Chrome 53 进行测试
+* 添加更新日志页面
+
+## 2026-12-18
+
+* 14/15/16 版本为一些不支持 `BigInt` 的旧版浏览器添加支持，已在 Chrome 53 进行测试
+
+## 2026-11-30
+
+* 可以在 14/15/16 版本中体验 17Preview 彩蛋内容
+* 向 Planet Viewer 和彩蛋列表添加浏览器功能检测
+* 向 15(V)/16(Baklava) 版本添加 cFPS 显示
+
+## 2026-11-29
+
+* 修复 16(Baklava) 版本的文字与 AUTO 按钮重叠问题
+* 删除对浏览器 `String.prototype.matchAll` 的要求
+* 修复 en-US 语言下日期格式错误问题
+* 修复轨迹 Deque 问题
+* 彩蛋列表添加 16(Baklava) 版本进入页
+* 添加 [17Preview Easter Egg Planet Viewer](https://landroid.js.org/viewer17.html) 页面
+
+## 2026-11-25
+
+* Planet Viewer 页面查找功能只能查找存在的日期
+* 修复 15(V)/16(Baklava) 版本的字体字号
+
+## 2026-11-24
+
+* 修复 16(Baklava) 版本在暂停时无法手动缩放问题
+* Planet Viewer 页面添加查找功能
+* 将 16(Baklava) 版本星系名称从 BKL 修复为 16
+
+## 2026-10-19
+
+* 修复 Planet Viewer 深色模式异常
+* Planet Viewer 页面显示日期标题
+
+## 2026-09-27
+
+* 添加 16(Baklava) 版本图标
+* Planet Viewer 添加 16(Baklava) 版本入口
+* 各个页面添加深色模式支持
+
+## 2026-09-16
+
+* 16(Baklava) 版本缩放添加平滑过渡
+* 15(V)/16(Baklava) 版本默认隐藏控件
+
+## 2026-08-14
+
+* 添加 KitKat 彩蛋进入页
+* 将 16(Baklava) 版本星系名称从 VIC 修复为 BKL
+* 添加 16(Baklava) 版本 AUTO 按钮
+
+## 2026-08-13
+
+添加 KitKat 彩蛋
+
+## 2026-07-31
+
+* 彩蛋列表添加 [Planet Viewer](https://landroid.js.org/viewer.html) 入口
+* 将 15(V)/16(Baklava) 版本最大倍速从 32x 修改为 50x
+* 将 14/15/16 页面标题从 `Easter Egg Player` 修改为 `Easter Egg Simulator`
+* 修复：在 15(V) 版本总是显示 THR 状态
+* 14/15/16 版本允许鼠标右键显示浏览器菜单
+
+## 2026-06-16
+
+添加 JellyBean 彩蛋
+
+## 2026-06-14
+
+* 彩蛋列表添加 UpsideDownCake / VanillaIceCream 版本进入页
+* 修改彩蛋列表部分彩蛋的进入方式
+
+## 2026-06-13
+
+* 添加 Gingerbread / Honeycomb / IceCreamSandwich 彩蛋
+* 向主页添加 [彩蛋列表](https://landroid.js.org/eggs/) 入口
+
+## 2026-06-12
+
+* 添加 16(Baklava) 版本
+* 添加 [彩蛋列表](https://landroid.js.org/eggs/) 页面
+
+## 2026-01-22
+
+* 将 15(V) 版本星系名称从 UDC 修复为 VIC
+* [Planet Viewer](https://landroid.js.org/viewer.html) 页面添加多个主题
+* [Planet Viewer](https://landroid.js.org/viewer.html) 页面添加显示所有小数位的选项
+
+## 2026-01-21
+
+* 将 Autopilot 状态显示从顶端移到底端
+* 优化了轨迹绘制性能
+* 向 15(V) 版本增加倍速功能
+
+## 2026-01-17
+
+* 更改 vFPS 计算方法
+* 鼠标双击可固定操作手柄
+* 将 `#rrggbbaa` 颜色改为 `rgba(r,g,b,a)` 颜色以避免 Android WebView 显示问题
+
+## 更早
+
+* 2026-01-10: 添加 [Planet Viewer](https://landroid.js.org/viewer.html) 页面
+* 2026-01-09: 添加 Roboto Mono 字体，将所有显示名称改为首字母大写
+* 2025-08-17: 修改 FPS 计算方法
+* 2025-08-16: 修改 Dynamic zoom 算法，缩放更加平滑
+* 2025-08-10: 向 15(V) 版本增加暂停、自动隐藏控件功能
+* 2025-07-16: 使用 [landroid.js.org](https://landroid.js.org) 域名
+* 2025-07-15: 加入 15(V) 版本
+* 2025-07-14: 第一个版本完成
+* 2025-07-11: 项目创建
