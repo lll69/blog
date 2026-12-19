@@ -2,7 +2,7 @@
 layout: post
 is_changelog: true
 title: "LAndroid-Web 更新日志"
-date: 2026-12-19 18:41 +0800
+date: 2026-12-19 21:45 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -14,6 +14,7 @@ permalink: /changelogs/landroid-web.html
 
 * 更多彩蛋为旧版浏览器添加支持，已在 Chrome 53 进行测试
 * 添加更新日志页面
+* 修复 Planet Viewer 页面在切换版本后查找结果错误的问题
 
 ## 2026-12-18
 
