@@ -1,8 +1,7 @@
 ---
 layout: post
+is_changelog: true
 title: "LAndroid-Web 更新日志"
-top_title: Changelog
-top_link: /changelogs/
 date: 2026-12-19 18:41 +0800
 categories: [changelog]
 lang: zh-CN
