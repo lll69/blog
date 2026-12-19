@@ -3,7 +3,7 @@ layout: post
 title: "LAndroid-Web 更新日志"
 top_title: Changelog
 top_link: /changelogs/
-date: 2026-12-19 17:02 +0800
+date: 2026-12-19 18:41 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -57,7 +57,7 @@ permalink: /changelogs/landroid-web.html
 * Planet Viewer 添加 16(Baklava) 版本入口
 * 各个页面添加深色模式支持
 
-## 2026-09-16
+## 2026-09-06
 
 * 16(Baklava) 版本缩放添加平滑过渡
 * 15(V)/16(Baklava) 版本默认隐藏控件
