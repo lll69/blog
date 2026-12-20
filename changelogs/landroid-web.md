@@ -2,7 +2,7 @@
 layout: post
 is_changelog: true
 title: "LAndroid-Web Changelog / 更新日志"
-date: 2026-12-20 14:16 +0800
+date: 2026-12-20 16:30 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -16,11 +16,13 @@ The following lists the major changelogs of the LAndroid-Web project.
 ## 2026-12-20
 
 * 向更多页面添加更新日志链接  
-  Add changelog links to more pages
+  Added changelog links to more pages
 * 将部分彩蛋的 `alert()` 改为 Snackbar 显示  
-  Change some of the Easter Eggs from `alert()` to display as a Snackbar
+  Changed some of the Easter Eggs from `alert()` to display as a Snackbar
 * 添加关于 FPS、vFPS、cFPS 以及 15/16 彩蛋右下角控件的说明  
-  Add notes on FPS, vFPS, cFPS, and the bottom-right controls in 15/16 Easter Egg
+  Added notes on FPS, vFPS, cFPS, and the bottom-right controls in 15/16 Easter Egg
+* 添加 [浏览器需求](https://landroid.js.org/browsers.html) 页面  
+  Added [Browser Requirements](https://landroid.js.org/browsers.html) page
 
 ## 2026-12-19
 
