@@ -2,7 +2,7 @@
 layout: post
 is_changelog: true
 title: "LAndroid-Web Changelog / 更新日志"
-date: 2026-12-20 16:30 +0800
+date: 2026-12-20 18:05 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -23,6 +23,8 @@ The following lists the major changelogs of the LAndroid-Web project.
   Added notes on FPS, vFPS, cFPS, and the bottom-right controls in 15/16 Easter Egg
 * 添加 [浏览器需求](https://landroid.js.org/browsers.html) 页面  
   Added [Browser Requirements](https://landroid.js.org/browsers.html) page
+* 修复网速较慢时彩蛋列表返回闪白屏问题  
+  Fixed the issue where the Easter Egg list flashes a white screen when going back with a slow internet connection
 
 ## 2026-12-19
 
