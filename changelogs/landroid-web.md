@@ -1,8 +1,8 @@
 ---
 layout: post
 is_changelog: true
-title: "LAndroid-Web 更新日志"
-date: 2026-12-19 21:45 +0800
+title: "LAndroid-Web Changelog / 更新日志"
+date: 2026-12-20 14:16 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -10,37 +10,62 @@ top_title: Changelogs
 top_link: /changelogs/
 ---
 
-以下列出 LAndroid-Web 项目的主要更新日志
+以下列出 LAndroid-Web 项目的主要更新日志．  
+The following lists the major changelogs of the LAndroid-Web project.
+
+## 2026-12-20
+
+* 向更多页面添加更新日志链接  
+  Add changelog links to more pages
+* 将部分彩蛋的 `alert()` 改为 Snackbar 显示  
+  Change some of the Easter Eggs from `alert()` to display as a Snackbar
+* 添加关于 FPS、vFPS、cFPS 以及 15/16 彩蛋右下角控件的说明  
+  Add notes on FPS, vFPS, cFPS, and the bottom-right controls in 15/16 Easter Egg
 
 ## 2026-12-19
 
-* 更多彩蛋为旧版浏览器添加支持，已在 Chrome 53 进行测试
-* 添加更新日志页面
-* 修复 Planet Viewer 页面在切换版本后查找结果错误的问题
+* 为更多彩蛋添加旧版浏览器支持，已在 Chrome 53 进行测试  
+  Added support for more Easter Eggs on legacy browsers, tested in Chrome 53
+* 添加更新日志页面  
+  Added the changelog page
+* 修复 Planet Viewer 页面在切换版本后查找结果错误的问题  
+  Fixed an issue where Planet Viewer returned incorrect search results after switching versions
 
 ## 2026-12-18
 
-* 14/15/16 版本为一些不支持 `BigInt` 的旧版浏览器添加支持，已在 Chrome 53 进行测试
+* 14/15/16 版本为一些不支持 `BigInt` 的旧版浏览器添加支持，已在 Chrome 53 进行测试  
+  Added support for the 14/15/16 versions on legacy browsers that don't support `BigInt`, tested in Chrome 53
 
 ## 2026-11-30
 
-* 可以在 14/15/16 版本中体验 17Preview 彩蛋内容
-* 向 Planet Viewer 和彩蛋列表添加浏览器功能检测
-* 向 15(V)/16(Baklava) 版本添加 cFPS 显示
+* 可以在 14/15/16 版本中体验 17Preview 彩蛋内容  
+  The 17Preview Easter Egg content can now be experienced within the 14/15/16 versions
+* 向 Planet Viewer 和彩蛋列表添加浏览器功能检测  
+  Added browser feature detection to Planet Viewer and the Easter Egg list
+* 向 15(V)/16(Baklava) 版本添加 cFPS 显示（实际每秒计算帧数）  
+  Added cFPS display (Actual frames calculated per second) to the 15(V)/16(Baklava) versions
 
 ## 2026-11-29
 
-* 修复 16(Baklava) 版本的文字与 AUTO 按钮重叠问题
-* 删除对浏览器 `String.prototype.matchAll` 的要求
-* 修复 en-US 语言下日期格式错误问题
-* 修复轨迹 Deque 问题
-* 彩蛋列表添加 16(Baklava) 版本进入页
-* 添加 [17Preview Easter Egg Planet Viewer](https://landroid.js.org/viewer17.html) 页面
+* 修复 16(Baklava) 版本的文字与 AUTO 按钮重叠问题  
+  Fixed the text overlapping issue with the AUTO button in the 16(Baklava) version
+* 删除对浏览器 `String.prototype.matchAll` 的要求  
+  Removed the requirement for `String.prototype.matchAll`
+* 修复 en-US 语言下日期格式错误问题  
+  Fixed the incorrect date format in the en-US locale
+* 修复轨迹 Deque 问题  
+  Fixed the Deque issue with ship tracks
+* 彩蛋列表添加 16(Baklava) 版本进入页  
+  Added the 16(Baklava) landing page to the Easter Egg list
+* 添加 [17Preview Easter Egg Planet Viewer](https://landroid.js.org/viewer17.html) 页面  
+  Added the [17Preview Easter Egg Planet Viewer](https://landroid.js.org/viewer17.html) page
 
 ## 2026-11-25
 
-* Planet Viewer 页面查找功能只能查找存在的日期
-* 修复 15(V)/16(Baklava) 版本的字体字号
+* Planet Viewer 页面查找功能只能查找存在的日期  
+  The search function on the Planet Viewer page can only look for dates that exist.
+* 修复 15(V)/16(Baklava) 版本的字体字号  
+  Fix the font size for 15(V)/16(Baklava) versions
 
 ## 2026-11-24
 
@@ -72,7 +97,7 @@ top_link: /changelogs/
 
 ## 2026-08-13
 
-添加 KitKat 彩蛋
+* 添加 KitKat 彩蛋
 
 ## 2026-07-31
 
@@ -84,7 +109,7 @@ top_link: /changelogs/
 
 ## 2026-06-16
 
-添加 JellyBean 彩蛋
+* 添加 JellyBean 彩蛋
 
 ## 2026-06-14
 
