@@ -2,7 +2,7 @@
 layout: post
 is_changelog: true
 title: "LAndroid-Web Changelog / 更新日志"
-date: 2026-12-20 18:05 +0800
+date: 2026-12-21 20:16 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -12,6 +12,10 @@ top_link: /changelogs/
 
 以下列出 LAndroid-Web 项目的主要更新日志．  
 The following lists the major changelogs of the LAndroid-Web project.
+
+## 2026-12-21
+* 修复全屏按钮在较新版 Chrome / Chromium-based 浏览器上无法退出全屏问题  
+  Fixed the issue where the fullscreen button couldn't exit fullscreen on newer versions of Chrome/Chromium-based browsers
 
 ## 2026-12-20
 
