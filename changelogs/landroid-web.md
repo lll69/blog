@@ -2,7 +2,7 @@
 layout: post
 is_changelog: true
 title: "LAndroid-Web Changelog / 更新日志"
-date: 2026-12-21 20:16 +0800
+date: 2026-12-23 22:41 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -12,6 +12,13 @@ top_link: /changelogs/
 
 以下列出 LAndroid-Web 项目的主要更新日志．  
 The following lists the major changelogs of the LAndroid-Web project.
+
+## 2026-12-23
+* 修复部分基于 WebView 的浏览器无法长按的问题，通过创建额外的 `Skip Animation` 按钮并添加 `-webkit-touch-callout: none`  
+  Fixed the issue where some WebView-based browsers couldn't long-press by creating an extra `Skip Animation` button and adding `-webkit-touch-callout: none`
+* 将 favicon15.svg 和 baklava_platlogo.svg 中的 `#00000000` 改为 `transparent` 以避免 WebView 显示问题  
+  Change `#00000000` to `transparent` in favicon15.svg and baklava_platlogo.svg to avoid WebView display issues
+
 
 ## 2026-12-21
 * 修复全屏按钮在较新版 Chrome / Chromium-based 浏览器上无法退出全屏问题  
