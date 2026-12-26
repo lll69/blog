@@ -2,7 +2,7 @@
 layout: post
 is_changelog: true
 title: "LAndroid-Web Changelog / 更新日志"
-date: 2026-12-23 22:41 +0800
+date: 2026-12-26 14:36 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
@@ -12,6 +12,14 @@ top_link: /changelogs/
 
 以下列出 LAndroid-Web 项目的主要更新日志．  
 The following lists the major changelogs of the LAndroid-Web project.
+
+## 2026-12-26
+* 将 index.html 基于反色的深色模式修改为基于 CSS 的深色模式  
+  Change index.html from an inverted-color dark mode to a CSS-based dark mode
+* 修复 Chrome/Chromium 在深色模式下按钮颜色不正常问题  
+  Fix the issue where button colors in Chrome/Chromium look wrong in dark mode
+* 添加 `Play 17Preview content` 和 `Don't plant flags when landing` 选项  
+  Add options `Play 17Preview content` and `Don't plant flags when landing`
 
 ## 2026-12-23
 * 修复部分基于 WebView 的浏览器无法长按的问题，通过创建额外的 `Skip Animation` 按钮并添加 `-webkit-touch-callout: none`  
