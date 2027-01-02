@@ -3,6 +3,7 @@ layout: post
 is_changelog: true
 title: "LAndroid-Web Changelog / 更新日志"
 date: 2026-12-26 14:36 +0800
+last_modified_at: 2026-12-26 14:36 +0800
 categories: [changelog]
 lang: zh-CN
 permalink: /changelogs/landroid-web.html
