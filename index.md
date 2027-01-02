@@ -1,6 +1,7 @@
 ---
 layout: base
 title: 主页
+top_link: https://lll69.github.io/
 ---
 
 # 页面
