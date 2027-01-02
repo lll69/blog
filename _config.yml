@@ -7,3 +7,5 @@ minima:
 lang: zh-CN
 permalink: /:year/:month/:day/:title/
 title: "lll69"
+url: "https://lll69.github.io"
+baseurl: "/blog"
